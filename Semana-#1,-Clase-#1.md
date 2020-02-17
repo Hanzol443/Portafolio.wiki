@@ -1,4 +1,3 @@
-Semana #1, Clase #1
 * Explicación del plan del curso
 * Presentación del profesor
 * Simulacro de evacuación en caso de sismo.
