@@ -3,4 +3,4 @@
 * Herramientas de modelado
 * Análisis de la forma general de modelar software, y su uso práctico.
 * Breve introducción a los patrones de diseño
-*Clasificación de patrones según propósito y según alcance.
+* Clasificación de patrones según propósito y según alcance.
